@@ -1,0 +1,6 @@
+# Runtime state (personal paper-trading history) — never commit
+state.json
+paper-ledger.jsonl
+config.json
+__pycache__/
+*.pyc

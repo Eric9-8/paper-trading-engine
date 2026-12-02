@@ -1,0 +1,2 @@
+# No third-party dependencies.
+# Python 3.10+ standard library only (json, os, sys, urllib.request, datetime).
